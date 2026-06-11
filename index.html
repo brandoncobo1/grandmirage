@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand Mirage Boutique Hotel Vlorë | Seafront Luxury on the Albanian Riviera</title>
+<meta name="description" content="Grand Mirage is a 4-star boutique hotel directly on the Vlorë seafront — sea-view rooms, sun terrace, bar and breakfast 80m from the beach. Book direct for the best rate.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.grandmirage.al/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Grand Mirage Boutique Hotel Vlorë">
+<meta property="og:description" content="4-star seafront boutique hotel in Vlorë, Albania. Sea-view rooms, steps from the beach.">
+<meta property="og:image" content="img/hero-desktop.jpg">
+<meta property="og:url" content="https://www.grandmirage.al/">
+<meta name="theme-color" content="#0D1F2D">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero-desktop.jpg" media="(min-width:768px)">
+<link rel="preload" as="image" href="img/hero-mobile.jpg" media="(max-width:767px)">
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"Hotel",
+  "name":"Grand Mirage Boutique Hotel",
+  "description":"4-star seafront boutique hotel in Vlorë, Albania, 80m from the beach.",
+  "url":"https://www.grandmirage.al",
+  "telephone":"+355696961567",
+  "starRating":{"@type":"Rating","ratingValue":"4"},
+  "address":{"@type":"PostalAddress","streetAddress":"Rr. Murat Tërbaçi","addressLocality":"Vlorë","postalCode":"9400","addressCountry":"AL"},
+  "geo":{"@type":"GeoCoordinates","latitude":40.4408,"longitude":19.4795},
+  "aggregateRating":{"@type":"AggregateRating","ratingValue":"4.7","reviewCount":"86","bestRating":"5"},
+  "image":"https://www.grandmirage.al/img/hero-desktop.jpg",
+  "sameAs":["https://www.instagram.com/grandmirage_/","https://www.facebook.com/p/Grand-Mirage-Hotel-100083367399379/"]
+}
+</script>
+
+<style>
+/* ─── RESET & BASE ─────────────────────────────────── */
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  font-family:'DM Sans',sans-serif;
+  font-weight:300;
+  background:#F5EFE4;
+  color:#0D1F2D;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{text-decoration:none;color:inherit}
+ul{list-style:none}
+
+/* ─── TOKENS ───────────────────────────────────────── */
+:root{
+  --navy:   #0D1F2D;
+  --navy2:  #081420;
+  --blue:   #4A9BAD;
+  --blue2:  #B8D9E3;
+  --cream:  #F5EFE4;
+  --cream2: #FAF7F2;
+  --brass:  #B8956A;
+  --muted:  #5E7383;
+  --border: #DDD5C8;
+  --white:  #FFFFFF;
+  --ease:   cubic-bezier(.4,0,.2,1);
+  --ease-out: cubic-bezier(.16,1,.3,1);
+  --pd: 'Playfair Display', Georgia, serif;
+  --ds: 'DM Sans', system-ui, sans-serif;
+}
+
+/* ─── UTILITY ──────────────────────────────────────── */
+.wrap{max-width:1240px;margin:0 auto;padding:0 48px}
+@media(max-width:768px){.wrap{padding:0 24px}}
+.eyebrow{
+  display:inline-block;
+  font-family:var(--ds);
+  font-size:10px;
+  font-weight:500;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--blue);
+  margin-bottom:16px;
+}
+.rule{width:40px;height:1px;background:var(--brass);margin-bottom:28px}
+
+/* ─── REVEAL ANIMATION ─────────────────────────────── */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease-out),transform .9s var(--ease-out)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.12s}
+.reveal.d2{transition-delay:.22s}
+.reveal.d3{transition-delay:.32s}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes widthGrow{from{width:0}to{width:40px}}
+@keyframes kbDesktop{
+  0%{transform:scale(1.06) translate(0,0)}
+  50%{transform:scale(1.12) translate(-1%,-.8%)}
+  100%{transform:scale(1.07) translate(.6%,-.3%)}
+}
+@keyframes kbMobile{
+  0%{transform:scale(1.06)}
+  100%{transform:scale(1.13) translateY(-1.5%)}
+}
+@keyframes sweep{
+  0%{left:-60%;opacity:0}
+  6%{opacity:1}
+  50%{left:140%;opacity:1}
+  56%{opacity:0}
+  100%{left:140%;opacity:0}
+}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes dotPulse{0%,100%{transform:scale(1);opacity:.6}50%{transform:scale(1.4);opacity:1}}
+
+/* ─── NAVBAR ───────────────────────────────────────── */
+#nav{
+  position:fixed;top:0;left:0;width:100%;z-index:900;
+  padding:22px 48px;
+  display:flex;align-items:center;justify-content:space-between;
+  color:var(--white);
+  transition:background .45s var(--ease),padding .45s var(--ease),color .45s var(--ease),box-shadow .45s var(--ease);
+}
+#nav.solid{
+  background:rgba(245,239,228,.94);
+  backdrop-filter:blur(16px) saturate(1.3);
+  -webkit-backdrop-filter:blur(16px) saturate(1.3);
+  color:var(--navy);
+  padding:14px 48px;
+  box-shadow:0 1px 0 rgba(0,0,0,.06),0 8px 28px rgba(13,31,45,.07);
+}
+@media(max-width:768px){#nav,#nav.solid{padding-left:22px;padding-right:22px}}
+
+.nav-logo{height:44px;width:auto;object-fit:contain;flex-shrink:0;
+  transition:filter .45s}
+#nav.solid .nav-logo{filter:none}
+
+.nav-links{
+  display:flex;align-items:center;gap:34px;
+  position:absolute;left:50%;transform:translateX(-50%);
+}
+.nav-link{
+  font-size:11px;font-weight:400;letter-spacing:.15em;text-transform:uppercase;
+  position:relative;padding:3px 0;
+  transition:opacity .2s;
+}
+.nav-link::after{
+  content:'';position:absolute;bottom:-2px;left:0;width:0;height:1px;
+  background:currentColor;transition:width .3s var(--ease);
+}
+.nav-link:hover::after{width:100%}
+@media(max-width:1100px){.nav-links{display:none}}
+
+.nav-r{display:flex;align-items:center;gap:18px}
+
+/* lang switcher */
+.lang-sw{display:flex;align-items:center;gap:2px}
+.lb{
+  background:none;border:none;cursor:pointer;
+  font-family:var(--ds);font-size:10px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;
+  color:inherit;opacity:.45;padding:4px 5px;
+  transition:opacity .2s;
+}
+.lb:hover{opacity:.8}
+.lb.on{opacity:1;border-bottom:1px solid currentColor}
+.ldv{font-size:9px;opacity:.25}
+
+/* book cta */
+.nav-cta{
+  font-size:10px;font-weight:500;letter-spacing:.18em;text-transform:uppercase;
+  border:1px solid currentColor;padding:9px 18px;
+  transition:background .3s,color .3s,border-color .3s;
+}
+#nav:not(.solid) .nav-cta:hover{background:var(--white);color:var(--navy);border-color:var(--white)}
+#nav.solid .nav-cta:hover{background:var(--navy);color:var(--cream);border-color:var(--navy)}
+
+/* hamburger */
+.ham{
+  display:none;background:none;border:none;cursor:pointer;
+  flex-direction:column;gap:5px;padding:4px;z-index:2;
+}
+.ham span{width:22px;height:1.5px;background:currentColor;display:block;transition:.3s}
+@media(max-width:1100px){.ham{display:flex};.lang-sw{display:none!important}}
+
+/* mobile menu */
+#mob{
+  display:none;position:fixed;inset:0;background:var(--cream);z-index:1000;
+  flex-direction:column;align-items:center;justify-content:center;gap:6px;
+}
+#mob.open{display:flex;animation:fadeUp .38s var(--ease-out)}
+#mob a{
+  font-family:var(--pd);font-size:34px;font-style:italic;
+  color:var(--navy);padding:8px 0;opacity:.8;
+  transition:color .2s,opacity .2s;
+}
+#mob a:hover{color:var(--blue);opacity:1}
+.mob-close{
+  position:absolute;top:22px;right:26px;
+  font-size:26px;cursor:pointer;background:none;border:none;color:var(--navy);
+}
+.mob-lang{display:flex;gap:10px;margin-top:22px}
+
+/* ─── HERO ─────────────────────────────────────────── */
+.hero{
+  position:relative;height:100vh;min-height:600px;
+  display:flex;align-items:flex-end;overflow:hidden;
+}
+
+/* Desktop bg */
+.hbg-d{
+  position:absolute;inset:0;z-index:0;
+  background:url('img/hero-desktop.jpg') center 35%/cover no-repeat;
+  animation:kbDesktop 28s ease-in-out infinite alternate;
+  will-change:transform;
+}
+/* Mobile bg — hidden on desktop, swap on mobile */
+.hbg-m{
+  display:none;position:absolute;inset:0;z-index:0;
+  background:url('img/hero-mobile.jpg') center 30%/cover no-repeat;
+  animation:kbMobile 24s ease-in-out infinite alternate;
+  will-change:transform;
+}
+@media(max-width:767px){.hbg-d{display:none}.hbg-m{display:block}}
+
+/* gradient — light from bottom, soft fog, no heavy dark overlay */
+.hov{
+  position:absolute;inset:0;z-index:1;
+  background:
+    linear-gradient(to top,
+      rgba(13,31,45,.82) 0%,
+      rgba(13,31,45,.38) 35%,
+      rgba(13,31,45,.1) 60%,
+      transparent 100%
+    ),
+    linear-gradient(to bottom,rgba(13,31,45,.22) 0%,transparent 25%);
+}
+
+/* light sweep */
+.hsweep{position:absolute;inset:0;z-index:2;overflow:hidden;pointer-events:none}
+.hsweep::before{
+  content:'';position:absolute;top:-100%;left:-60%;
+  width:32%;height:300%;
+  background:linear-gradient(90deg,transparent,rgba(184,217,227,.08) 45%,rgba(255,255,255,.12) 50%,rgba(184,217,227,.08) 55%,transparent);
+  transform:rotate(20deg);
+  animation:sweep 18s ease-in-out 3s infinite;
+}
+
+/* canvas for particles */
+#hcanvas{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.55}
+
+.hcontent{
+  position:relative;z-index:4;
+  padding:0 64px 9vh;width:100%;max-width:1240px;margin:0 auto;
+}
+@media(max-width:768px){.hcontent{padding:0 26px 14vh}}
+
+.h-pre{
+  font-family:var(--pd);font-size:13px;font-style:italic;
+  letter-spacing:.28em;color:rgba(255,255,255,.85);
+  margin-bottom:20px;
+  animation:fadeUp .8s var(--ease-out) .3s both;
+}
+.h-title{
+  font-family:var(--pd);
+  font-size:clamp(52px,9vw,118px);
+  font-weight:400;line-height:.96;
+  color:var(--white);
+  margin-bottom:24px;
+}
+.h-title .line{display:block}
+.h-title .italic{font-style:italic;color:var(--blue2)}
+/* word-blur entrance, each word staggered */
+.h-title .w{
+  display:inline-block;
+  opacity:0;
+  animation:fadeUp .8s var(--ease-out) both;
+  filter:blur(0);
+}
+.h-line{
+  height:1px;background:var(--brass);margin-bottom:26px;
+  width:0;animation:widthGrow .9s ease .4s forwards;
+}
+.h-sub{
+  font-size:clamp(12px,1.3vw,14px);letter-spacing:.06em;line-height:1.85;
+  color:rgba(255,255,255,.72);max-width:420px;margin-bottom:38px;
+  animation:fadeUp .8s var(--ease-out) .8s both;
+}
+.h-btns{
+  display:flex;gap:14px;flex-wrap:wrap;
+  animation:fadeUp .8s var(--ease-out) 1s both;
+}
+.btn{
+  display:inline-flex;align-items:center;gap:10px;
+  font-family:var(--ds);font-size:10px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;
+  padding:14px 30px;transition:all .32s var(--ease);cursor:pointer;border:none;
+}
+.btn-fill{background:var(--blue);color:var(--white);border:1px solid var(--blue)}
+.btn-fill:hover{background:#3a8090;border-color:#3a8090}
+.btn-ghost{border:1px solid rgba(255,255,255,.5);color:var(--white)}
+.btn-ghost:hover{background:var(--white);color:var(--navy);border-color:var(--white)}
+.btn-dark{background:var(--navy);color:var(--cream);border:1px solid var(--navy)}
+.btn-dark:hover{background:var(--blue);border-color:var(--blue)}
+.btn-wa{background:#25D366;color:#fff;border:1px solid #25D366}
+.btn-wa:hover{background:#1ebe5d;border-color:#1ebe5d}
+.btn-wa svg{width:15px;height:15px;flex-shrink:0}
+.btn-outline{border:1px solid var(--navy);color:var(--navy)}
+.btn-outline:hover{background:var(--navy);color:var(--cream)}
+
+/* scroll cue */
+.scue{
+  position:absolute;bottom:36px;left:50%;transform:translateX(-50%);z-index:4;
+  display:flex;flex-direction:column;align-items:center;gap:9px;
+  font-size:9px;letter-spacing:.24em;text-transform:uppercase;
+  color:rgba(255,255,255,.5);
+  animation:fadeUp .7s var(--ease-out) 1.4s both;
+}
+.scue-bar{width:1px;height:36px;background:linear-gradient(rgba(255,255,255,.55),transparent);animation:floaty 2.6s ease infinite}
+@media(max-width:768px){.scue{bottom:7vh}}
+
+/* ─── TRUST BAR ────────────────────────────────────── */
+.trust{background:var(--navy2);padding:28px 0}
+.trust-inner{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.06)}
+.trust-cell{
+  background:var(--navy2);text-align:center;
+  padding:10px 20px;
+}
+.trust-n{
+  font-family:var(--pd);font-size:42px;font-style:italic;
+  color:var(--blue2);display:block;line-height:1;margin-bottom:5px;
+}
+.trust-l{font-size:9px;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.38)}
+@media(max-width:640px){.trust-inner{grid-template-columns:repeat(2,1fr)}}
+
+/* ─── MARQUEE ──────────────────────────────────────── */
+.marquee-wrap{
+  overflow:hidden;white-space:nowrap;
+  background:var(--cream2);
+  padding:24px 0;
+  border-bottom:1px solid var(--border);
+}
+.marquee-track{
+  display:inline-flex;align-items:center;gap:52px;
+  animation:marquee 30s linear infinite;
+}
+.marquee-wrap:hover .marquee-track{animation-play-state:paused}
+.mi{
+  display:inline-flex;align-items:center;gap:52px;
+  font-family:var(--pd);font-style:italic;font-size:28px;
+  color:var(--navy);
+}
+.mi-dot{color:var(--brass);font-style:normal;font-size:14px}
+
+/* ─── INTRO ────────────────────────────────────────── */
+.intro{padding:130px 0;background:var(--cream)}
+.intro-layout{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+@media(max-width:900px){.intro-layout{grid-template-columns:1fr;gap:44px}}
+.intro-text h2{
+  font-family:var(--pd);font-size:clamp(34px,4.2vw,56px);
+  font-weight:400;line-height:1.12;margin-bottom:26px;
+}
+.intro-text h2 em{font-style:italic;color:var(--blue)}
+.intro-text p{font-size:15px;color:var(--muted);line-height:1.95;margin-bottom:20px}
+.intro-stats{display:grid;grid-template-columns:1fr 1fr;gap:4px}
+.stat-box{padding:38px 32px}
+.stat-box:nth-child(1){background:var(--blue2)}
+.stat-box:nth-child(2){background:var(--navy);color:var(--white)}
+.stat-box:nth-child(3){background:var(--cream2);border:1px solid var(--border)}
+.stat-box:nth-child(4){background:var(--blue);color:var(--white)}
+.stat-n{
+  font-family:var(--pd);font-size:58px;font-style:italic;
+  line-height:1;display:block;margin-bottom:7px;
+}
+.stat-box:nth-child(2) .stat-n{color:var(--blue2)}
+.stat-box:nth-child(4) .stat-n{color:rgba(255,255,255,.9)}
+.stat-l{font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.55}
+@media(max-width:640px){.stat-box{padding:28px 22px}}
+
+/* ─── ROOMS ────────────────────────────────────────── */
+.rooms{padding:0 0 120px;background:var(--cream)}
+.rooms-head{text-align:center;margin-bottom:56px}
+.rooms-head h2{font-family:var(--pd);font-size:clamp(32px,4vw,52px);font-weight:400;font-style:italic;line-height:1.1}
+.rooms-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
+@media(max-width:768px){.rooms-grid{grid-template-columns:1fr;gap:14px}}
+.rc{position:relative;overflow:hidden;display:block;cursor:pointer}
+.rc-img{height:430px;transition:transform 1.1s var(--ease-out)}
+@media(max-width:768px){.rc-img{height:300px}}
+.rc:hover .rc-img{transform:scale(1.05)}
+.rc-body{
+  position:absolute;bottom:0;left:0;right:0;padding:30px;
+  background:linear-gradient(to top,rgba(8,20,32,.92) 0%,rgba(8,20,32,.3) 55%,transparent 100%);
+  color:var(--white);
+}
+.rc-label{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue2);margin-bottom:7px;font-weight:500}
+.rc-name{font-family:var(--pd);font-size:26px;font-style:italic;margin-bottom:14px}
+.rc-foot{
+  display:flex;justify-content:space-between;align-items:center;
+  border-top:1px solid rgba(255,255,255,.16);padding-top:14px;
+}
+.rc-price{font-size:12px;letter-spacing:.04em;opacity:.8}
+.rc-price b{font-family:var(--pd);font-size:20px;font-style:italic;font-weight:400}
+.rc-arrow{
+  font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+  color:var(--blue2);display:inline-flex;align-items:center;gap:6px;
+  transition:gap .3s;
+}
+.rc:hover .rc-arrow{gap:12px}
+
+/* ─── FEATURE SPLIT (terrace) ──────────────────────── */
+.split{display:grid;grid-template-columns:1fr 1fr;min-height:580px}
+@media(max-width:900px){.split{grid-template-columns:1fr}}
+.split-img{overflow:hidden}
+.split-img img{height:100%;min-height:320px;transition:transform 1.2s var(--ease-out)}
+.split:hover .split-img img{transform:scale(1.04)}
+.split-body{
+  background:var(--navy);color:var(--white);
+  padding:90px 72px;
+  display:flex;flex-direction:column;justify-content:center;
+}
+@media(max-width:900px){.split-body{padding:64px 30px}}
+.split-body .eyebrow{color:var(--blue2)}
+.split-body h2{
+  font-family:var(--pd);font-size:clamp(30px,3.4vw,48px);
+  font-weight:400;font-style:italic;line-height:1.16;margin-bottom:22px;
+}
+.split-body p{font-size:14.5px;color:rgba(255,255,255,.58);line-height:1.9;margin-bottom:22px}
+.split-list{margin-bottom:36px}
+.split-list li{
+  font-size:11px;letter-spacing:.12em;text-transform:uppercase;
+  color:rgba(255,255,255,.5);
+  padding:13px 0;border-bottom:1px solid rgba(255,255,255,.08);
+  display:flex;align-items:center;gap:14px;
+}
+.split-list li::before{content:'';width:24px;height:1px;background:var(--blue2);flex-shrink:0}
+
+/* ─── AMENITIES ────────────────────────────────────── */
+.amenities{padding:120px 0;background:var(--cream2)}
+.am-head{text-align:center;margin-bottom:60px}
+.am-head h2{font-family:var(--pd);font-size:clamp(30px,4vw,52px);font-weight:400;font-style:italic}
+.am-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border)}
+@media(max-width:768px){.am-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.am-grid{grid-template-columns:1fr}}
+.am-cell{
+  background:var(--cream2);padding:42px 34px;
+  transition:background .4s;
+}
+.am-cell:hover{background:var(--white)}
+.am-ico{color:var(--blue);margin-bottom:18px}
+.am-name{font-family:var(--pd);font-size:21px;font-style:italic;margin-bottom:9px}
+.am-desc{font-size:13px;color:var(--muted);line-height:1.75}
+
+/* ─── PHOTO STRIP ──────────────────────────────────── */
+.pstrip{display:grid;grid-template-columns:repeat(4,1fr);height:300px;gap:4px}
+@media(max-width:768px){.pstrip{grid-template-columns:repeat(2,1fr);height:380px}}
+.ps-img{overflow:hidden}
+.ps-img img{transition:transform 1s var(--ease-out)}
+.ps-img:hover img{transform:scale(1.06)}
+
+/* ─── GALLERY ──────────────────────────────────────── */
+.gallery{padding:120px 0;background:var(--cream)}
+.gal-head{text-align:center;margin-bottom:54px}
+.gal-head h2{font-family:var(--pd);font-size:clamp(30px,4vw,52px);font-weight:400;font-style:italic}
+.gal-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-auto-rows:196px;
+  gap:5px;
+}
+@media(max-width:768px){.gal-grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:160px}}
+.gi{overflow:hidden}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform .9s var(--ease-out),filter .35s}
+.gi:hover img{transform:scale(1.08);filter:brightness(1.05)}
+.gi.w2{grid-column:span 2}
+.gi.r2{grid-row:span 2}
+@media(max-width:768px){.gi.w2{grid-column:span 2}.gi.r2{grid-row:span 1}}
+
+/* ─── REVIEW PREVIEW ───────────────────────────────── */
+.review-s{
+  padding:120px 0;
+  background:var(--navy);color:var(--white);text-align:center;
+}
+.review-s .eyebrow{color:var(--blue2)}
+.rev-stars{font-size:24px;color:var(--brass);letter-spacing:4px;margin-bottom:20px}
+.rev-quote{
+  font-family:var(--pd);font-size:clamp(24px,3.4vw,44px);
+  font-style:italic;line-height:1.4;
+  max-width:820px;margin:0 auto 28px;
+}
+.rev-by{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.45)}
+.rev-cta{margin-top:48px}
+
+/* ─── CTA STRIP ────────────────────────────────────── */
+.cta-s{
+  position:relative;padding:130px 0;text-align:center;
+  background:var(--navy2);overflow:hidden;
+}
+.cta-bg{
+  position:absolute;inset:0;z-index:0;
+  background-size:cover;background-position:center;
+  opacity:.2;
+}
+.cta-inner{position:relative;z-index:2}
+.cta-inner .eyebrow{color:var(--blue2)}
+.cta-inner h2{
+  font-family:var(--pd);font-size:clamp(40px,6.5vw,86px);
+  font-weight:400;font-style:italic;color:var(--white);
+  margin-bottom:14px;line-height:1.06;
+}
+.cta-sub{font-size:13px;letter-spacing:.07em;color:rgba(255,255,255,.48);margin-bottom:44px}
+.cta-btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+@media(max-width:768px){.cta-s{padding:86px 0}}
+
+/* ─── FOOTER ───────────────────────────────────────── */
+footer{background:var(--navy2);color:rgba(255,255,255,.42);padding:76px 0 32px}
+.foot-inner{max-width:1240px;margin:0 auto;padding:0 48px}
+@media(max-width:768px){.foot-inner{padding:0 24px}}
+.foot-grid{
+  display:grid;grid-template-columns:1.6fr 1fr 1fr 1.2fr;
+  gap:48px;padding-bottom:52px;
+  border-bottom:1px solid rgba(255,255,255,.07);
+}
+@media(max-width:860px){.foot-grid{grid-template-columns:1fr 1fr;gap:32px}}
+@media(max-width:480px){.foot-grid{grid-template-columns:1fr}}
+.foot-logo{height:52px;width:auto;object-fit:contain;filter:brightness(0) invert(1);opacity:.9;margin-bottom:18px}
+.foot-tag{font-family:var(--pd);font-size:13px;font-style:italic;color:rgba(255,255,255,.55);line-height:1.8;max-width:270px}
+.foot-soc{display:flex;gap:12px;margin-top:18px}
+.foot-soc a{
+  width:36px;height:36px;border:1px solid rgba(255,255,255,.15);border-radius:50%;
+  display:flex;align-items:center;justify-content:center;
+  transition:all .3s;
+}
+.foot-soc a:hover{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.35);transform:translateY(-2px)}
+.foot-soc svg{width:16px;height:16px}
+.ft{font-size:9px;letter-spacing:.22em;text-transform:uppercase;color:var(--blue2);display:block;margin-bottom:18px;font-weight:500}
+footer ul li{font-size:12px;line-height:2.4}
+footer a{color:rgba(255,255,255,.48);transition:color .2s}
+footer a:hover{color:var(--blue2)}
+.foot-copy{padding-top:28px;text-align:center;font-size:10px;letter-spacing:.09em;color:rgba(255,255,255,.22)}
+</style>
+</head>
+<body>
+
+<!-- ═══ NAV ═══════════════════════════════════════════ -->
+<nav id="nav">
+  <a href="index.html">
+    <img src="img/logo.png" alt="Grand Mirage Boutique Hotel" class="nav-logo">
+  </a>
+
+  <div class="nav-links">
+    <a href="about.html"    class="nav-link" data-t="navAbout">About</a>
+    <a href="sea-view-double.html" class="nav-link" data-t="navRooms">Rooms</a>
+    <a href="location.html" class="nav-link" data-t="navLoc">Location</a>
+    <a href="reviews.html"  class="nav-link" data-t="navRev">Reviews</a>
+    <a href="faq.html"      class="nav-link">FAQ</a>
+  </div>
+
+  <div class="nav-r">
+    <div class="lang-sw">
+      <button class="lb on" onclick="L('en')">EN</button>
+      <span class="ldv">/</span>
+      <button class="lb"    onclick="L('sq')">AL</button>
+      <span class="ldv">/</span>
+      <button class="lb"    onclick="L('it')">IT</button>
+    </div>
+    <a href="booking.html" class="nav-cta" data-t="navBook">Book Now</a>
+    <button class="ham" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- mobile menu -->
+<div id="mob">
+  <button class="mob-close" id="mobClose">✕</button>
+  <a href="index.html"           data-t="navHome">Home</a>
+  <a href="about.html"           data-t="navAbout">About</a>
+  <a href="sea-view-double.html" data-t="navRooms">Rooms</a>
+  <a href="location.html"        data-t="navLoc">Location</a>
+  <a href="reviews.html"         data-t="navRev">Reviews</a>
+  <a href="faq.html">FAQ</a>
+  <a href="booking.html"         data-t="navBook">Book Now</a>
+  <div class="mob-lang">
+    <button class="lb on" onclick="L('en')">EN</button>
+    <span class="ldv">/</span>
+    <button class="lb"    onclick="L('sq')">AL</button>
+    <span class="ldv">/</span>
+    <button class="lb"    onclick="L('it')">IT</button>
+  </div>
+</div>
+
+<!-- ═══ HERO ═══════════════════════════════════════════ -->
+<section class="hero">
+  <div class="hbg-d"></div>
+  <div class="hbg-m"></div>
+  <div class="hov"></div>
+  <div class="hsweep"></div>
+  <canvas id="hcanvas"></canvas>
+
+  <div class="hcontent wrap" style="max-width:none">
+    <p class="h-pre" data-t="heroPre">On the Vlorë seafront</p>
+    <h1 class="h-title" id="hTitle"></h1>
+    <div class="h-line"></div>
+    <p class="h-sub" data-t="heroSub">A 4-star boutique hotel where the Adriatic starts at your window. 80 metres to the sand.</p>
+    <div class="h-btns">
+      <a href="booking.html"         class="btn btn-fill" data-t="heroBook">Book Your Stay</a>
+      <a href="sea-view-double.html" class="btn btn-ghost" data-t="heroRooms">See Rooms</a>
+    </div>
+  </div>
+
+  <div class="scue">
+    <span data-t="scroll">Scroll</span>
+    <div class="scue-bar"></div>
+  </div>
+</section>
+
+<!-- ═══ TRUST BAR ═════════════════════════════════════ -->
+<div class="trust">
+  <div class="wrap">
+    <div class="trust-inner">
+      <div class="trust-cell"><span class="trust-n">4.7</span><span class="trust-l" data-t="t1">Guest Rating</span></div>
+      <div class="trust-cell"><span class="trust-n">80m</span><span class="trust-l" data-t="t2">To the Beach</span></div>
+      <div class="trust-cell"><span class="trust-n">4★</span><span class="trust-l" data-t="t3">Boutique Hotel</span></div>
+      <div class="trust-cell"><span class="trust-n">24h</span><span class="trust-l" data-t="t4">Front Desk</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ MARQUEE ═══════════════════════════════════════ -->
+<div class="marquee-wrap">
+  <div class="marquee-track" id="mtrack"></div>
+</div>
+
+<!-- ═══ INTRO ══════════════════════════════════════════ -->
+<section class="intro reveal">
+  <div class="wrap">
+    <div class="intro-layout">
+      <div class="intro-text">
+        <span class="eyebrow" data-t="introEyebrow">The Hotel</span>
+        <h2 data-t="introTitle">Where the sea is the first thing <em>you see.</em></h2>
+        <p data-t="introP1">Grand Mirage sits directly on the Vlorë waterfront — where the Albanian Riviera meets the city. Modern rooms, private balconies, and a sun terrace that turns every morning into a reason to stay longer.</p>
+        <p data-t="introP2">The beach is eighty metres away. The Adriatic is right there in the window. Everything else is detail.</p>
+        <div class="rule"></div>
+        <a href="about.html" class="btn btn-dark" data-t="introBtn">About the Hotel</a>
+      </div>
+      <div class="intro-stats reveal d1">
+        <div class="stat-box"><span class="stat-n">12</span><span class="stat-l" data-t="s1">Boutique Rooms</span></div>
+        <div class="stat-box"><span class="stat-n">80m</span><span class="stat-l" data-t="s2">From the Beach</span></div>
+        <div class="stat-box"><span class="stat-n">9.4</span><span class="stat-l" data-t="s3">Booking.com</span></div>
+        <div class="stat-box"><span class="stat-n">4★</span><span class="stat-l" data-t="s4">Star Hotel</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PHOTO STRIP ════════════════════════════════════ -->
+<div class="pstrip">
+  <div class="ps-img"><img src="img/terrace-sea.jpg"        alt="Sun terrace over the sea" loading="lazy"></div>
+  <div class="ps-img"><img src="img/room-seaview-taupe.jpg" alt="Sea view bedroom" loading="lazy"></div>
+  <div class="ps-img"><img src="img/room-green-wall.jpg"    alt="Green-wall deluxe room" loading="lazy"></div>
+  <div class="ps-img"><img src="img/bath-mirror.jpg"        alt="Backlit bathroom mirror" loading="lazy"></div>
+</div>
+
+<!-- ═══ ROOMS ══════════════════════════════════════════ -->
+<section class="rooms">
+  <div class="wrap">
+    <div class="rooms-head reveal">
+      <span class="eyebrow" data-t="roomsEyebrow">Accommodation</span>
+      <h2 data-t="roomsTitle">Rooms with a view of the water.</h2>
+    </div>
+    <div class="rooms-grid">
+      <a href="sea-view-double.html" class="rc reveal">
+        <img class="rc-img" src="img/room-seaview-taupe.jpg" alt="Sea View Double Room">
+        <div class="rc-body">
+          <div class="rc-label" data-t="r1l">Sea View</div>
+          <div class="rc-name" data-t="r1n">Sea View Double</div>
+          <div class="rc-foot">
+            <span class="rc-price"><span data-t="from">From</span> <b>€95</b> <span data-t="night">/ night</span></span>
+            <span class="rc-arrow" data-t="disc">Discover →</span>
+          </div>
+        </div>
+      </a>
+      <a href="deluxe-balcony.html" class="rc reveal d1">
+        <img class="rc-img" src="img/room-green-wall.jpg" alt="Deluxe Balcony Room">
+        <div class="rc-body">
+          <div class="rc-label" data-t="r2l">Deluxe</div>
+          <div class="rc-name" data-t="r2n">Deluxe Balcony Room</div>
+          <div class="rc-foot">
+            <span class="rc-price"><span data-t="from">From</span> <b>€120</b> <span data-t="night">/ night</span></span>
+            <span class="rc-arrow" data-t="disc">Discover →</span>
+          </div>
+        </div>
+      </a>
+      <a href="family-room.html" class="rc reveal">
+        <img class="rc-img" src="img/room-padded.jpg" alt="Family Room">
+        <div class="rc-body">
+          <div class="rc-label" data-t="r3l">Family</div>
+          <div class="rc-name" data-t="r3n">Family Room</div>
+          <div class="rc-foot">
+            <span class="rc-price"><span data-t="from">From</span> <b>€150</b> <span data-t="night">/ night</span></span>
+            <span class="rc-arrow" data-t="disc">Discover →</span>
+          </div>
+        </div>
+      </a>
+      <a href="panoramic-suite.html" class="rc reveal d1">
+        <img class="rc-img" src="img/room-seaview-direct.jpg" alt="Panoramic Suite">
+        <div class="rc-body">
+          <div class="rc-label" data-t="r4l">Suite</div>
+          <div class="rc-name" data-t="r4n">Panoramic Suite</div>
+          <div class="rc-foot">
+            <span class="rc-price"><span data-t="from">From</span> <b>€190</b> <span data-t="night">/ night</span></span>
+            <span class="rc-arrow" data-t="disc">Discover →</span>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TERRACE SPLIT ══════════════════════════════════ -->
+<section class="split reveal">
+  <div class="split-img"><img src="img/terrace-sea.jpg" alt="Sun terrace at Grand Mirage with sea view"></div>
+  <div class="split-body">
+    <span class="eyebrow" data-t="terrEyebrow">Sun Terrace & Bar</span>
+    <h2 data-t="terrTitle">Mornings with coffee. Evenings with the sea.</h2>
+    <p data-t="terrP">Our terrace looks straight out over the Bay of Vlorë. Breakfast — continental and Italian — is served as the morning light comes up over the water.</p>
+    <ul class="split-list">
+      <li data-t="terrF1">Breakfast on the terrace daily</li>
+      <li data-t="terrF2">Bar open through the afternoon</li>
+      <li data-t="terrF3">Unobstructed sea views</li>
+    </ul>
+    <a href="booking.html" class="btn btn-ghost" style="align-self:flex-start;border-color:rgba(255,255,255,.4)" data-t="terrBtn">Reserve a Stay</a>
+  </div>
+</section>
+
+<!-- ═══ AMENITIES ══════════════════════════════════════ -->
+<section class="amenities">
+  <div class="wrap">
+    <div class="am-head reveal">
+      <span class="eyebrow" data-t="amEyebrow">Everything Included</span>
+      <h2 data-t="amTitle">Made for an easy stay.</h2>
+    </div>
+    <div class="am-grid reveal">
+      <div class="am-cell">
+        <div class="am-ico"><svg width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <div class="am-name" data-t="a1n">Sea Views</div>
+        <p class="am-desc" data-t="a1d">Most rooms open directly onto the Adriatic with a private balcony.</p>
+      </div>
+      <div class="am-cell">
+        <div class="am-ico"><svg width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0116 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div class="am-name" data-t="a2n">80m to Beach</div>
+        <p class="am-desc" data-t="a2d">Vlorë Beach is a 90-second walk from the front door.</p>
+      </div>
+      <div class="am-cell">
+        <div class="am-ico"><svg width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2"><rect x="1" y="3" width="15" height="13"/><path d="M16 8h4l3 3v5h-7V8Z"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></div>
+        <div class="am-name" data-t="a3n">Free Parking</div>
+        <p class="am-desc" data-t="a3d">Private on-site parking for every guest, no reservation needed.</p>
+      </div>
+      <div class="am-cell">
+        <div class="am-ico"><svg width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2"><path d="M5 12.55a11 11 0 0114.08 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0"/><circle cx="12" cy="20" r="1"/></svg></div>
+        <div class="am-name" data-t="a4n">Free Wi-Fi</div>
+        <p class="am-desc" data-t="a4d">High-speed connection throughout every room and the terrace.</p>
+      </div>
+      <div class="am-cell">
+        <div class="am-ico"><svg width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2"><path d="M3 3v18h18M7 14l4-4 3 3 5-6"/></svg></div>
+        <div class="am-name" data-t="a5n">Breakfast Daily</div>
+        <p class="am-desc" data-t="a5d">Continental and Italian options, fresh on the terrace each morning.</p>
+      </div>
+      <div class="am-cell">
+        <div class="am-ico"><svg width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div>
+        <div class="am-name" data-t="a6n">24h Reception</div>
+        <p class="am-desc" data-t="a6d">Front desk and security around the clock, in three languages.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ GALLERY ════════════════════════════════════════ -->
+<section class="gallery">
+  <div class="wrap">
+    <div class="gal-head reveal">
+      <span class="eyebrow" data-t="galEyebrow">Gallery</span>
+      <h2 data-t="galTitle">Inside Grand Mirage.</h2>
+    </div>
+    <div class="gal-grid reveal">
+      <!-- row 1 — feature + 2 details -->
+      <div class="gi w2 r2"><img src="img/room-green-sea.jpg"      alt="Green-wall sea view room, Grand Mirage Vlorë" loading="lazy"></div>
+      <div class="gi">      <img src="img/bath-mirror.jpg"          alt="Backlit mirror bathroom" loading="lazy"></div>
+      <div class="gi">      <img src="img/room-rose.jpg"            alt="Rose-toned room" loading="lazy"></div>
+      <!-- row 2 (fills next to feature span) -->
+      <div class="gi">      <img src="img/bath-dots.jpg"            alt="Black-dot wall bathroom" loading="lazy"></div>
+      <div class="gi">      <img src="img/room-warm-lamp.jpg"       alt="Warm bedside lamp detail" loading="lazy"></div>
+      <!-- row 3 — wide + 2 -->
+      <div class="gi w2">   <img src="img/room-green-mirror.jpg"    alt="Sea view room reflected in mirror" loading="lazy"></div>
+      <div class="gi">      <img src="img/bath-wood.jpg"            alt="Wood-panelled bathroom" loading="lazy"></div>
+      <div class="gi">      <img src="img/room-padded-night.jpg"    alt="Padded headboard room at night" loading="lazy"></div>
+      <!-- row 4 — feature right + 3 -->
+      <div class="gi">      <img src="img/room-twin-desk.jpg"       alt="Twin room with work desk" loading="lazy"></div>
+      <div class="gi">      <img src="img/room-blue.jpg"            alt="Blue-curtained sea view room" loading="lazy"></div>
+      <div class="gi r2">   <img src="img/room-seaview-taupe.jpg"   alt="Taupe sea view room, morning light" loading="lazy"></div>
+      <div class="gi">      <img src="img/bath-dark.jpg"            alt="Dark stone bathroom with black sink" loading="lazy"></div>
+      <!-- row 5 -->
+      <div class="gi">      <img src="img/room-door-suite.jpg"      alt="Classic-door suite entrance" loading="lazy"></div>
+      <div class="gi">      <img src="img/room-white-door.jpg"      alt="White room with classic door" loading="lazy"></div>
+      <div class="gi w2">   <img src="img/room-green-bed.jpg"       alt="Green headboard room with sea view" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- mood strip between amenities + review -->
+<div class="pstrip" style="height:260px">
+  <div class="ps-img"><img src="img/room-warm-lamp.jpg"    alt="Warm bedside lamp at night" loading="lazy"></div>
+  <div class="ps-img"><img src="img/room-padded-night.jpg" alt="Padded headboard room, evening" loading="lazy"></div>
+  <div class="ps-img"><img src="img/room-blue.jpg"         alt="Blue-curtained sea-view room" loading="lazy"></div>
+  <div class="ps-img"><img src="img/hero-about.jpg"        alt="Deluxe sea view room morning" loading="lazy"></div>
+</div>
+
+<!-- ═══ REVIEW ════════════════════════════════════════ -->
+<section class="review-s reveal">
+  <div class="wrap">
+    <span class="eyebrow" data-t="revEyebrow">Guest Reviews</span>
+    <div class="rev-stars">★★★★★</div>
+    <p class="rev-quote" data-t="revQuote">"Beautifully located right by the sea, with breathtaking views and easy beach access. Our third year here — and not the last."</p>
+    <p class="rev-by" data-t="revBy">— Returning guest · Booking.com</p>
+    <div class="rev-cta">
+      <a href="reviews.html" class="btn btn-ghost" style="border-color:rgba(255,255,255,.4)" data-t="revBtn">Read All Reviews</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA STRIP ══════════════════════════════════════ -->
+<section class="cta-s">
+  <div class="cta-bg" style="background-image:url('img/hero-green.jpg')"></div>
+  <div class="cta-inner wrap">
+    <span class="eyebrow" data-t="ctaEyebrow">Reservations</span>
+    <h2 data-t="ctaTitle">Your sea view<br>is waiting.</h2>
+    <p class="cta-sub" data-t="ctaSub">Grand Mirage Boutique Hotel — Vlorë, Albania</p>
+    <div class="cta-btns">
+      <a href="booking.html" class="btn btn-fill" data-t="ctaBook">Book Direct</a>
+      <a href="https://wa.me/355696961567?text=Hi%2C%20I'd%20like%20to%20book%20at%20Grand%20Mirage" class="btn btn-wa">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ══════════════════════════════════════════ -->
+<footer>
+  <div class="foot-inner">
+    <div class="foot-grid">
+      <div>
+        <img src="img/logo.png" alt="Grand Mirage Boutique Hotel" class="foot-logo">
+        <p class="foot-tag" data-t="footTag">A modern seafront boutique hotel on the Albanian Riviera. Steps from the beach, made for the view.</p>
+        <div class="foot-soc">
+          <a href="https://www.instagram.com/grandmirage_/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+              <rect x="2" y="2" width="20" height="20" rx="5"/>
+              <circle cx="12" cy="12" r="4"/>
+              <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
+            </svg>
+          </a>
+          <a href="https://www.facebook.com/p/Grand-Mirage-Hotel-100083367399379/" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/>
+            </svg>
+          </a>
+          <a href="https://wa.me/355696961567" target="_blank" rel="noopener" aria-label="WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <span class="ft" data-t="fNav">Explore</span>
+        <ul>
+          <li><a href="index.html"   data-t="navHome">Home</a></li>
+          <li><a href="about.html"   data-t="navAbout">About</a></li>
+          <li><a href="location.html" data-t="navLoc">Location</a></li>
+          <li><a href="reviews.html" data-t="navRev">Reviews</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="ft" data-t="fRooms">Rooms</span>
+        <ul>
+          <li><a href="sea-view-double.html"  data-t="r1n">Sea View Double</a></li>
+          <li><a href="deluxe-balcony.html"   data-t="r2n">Deluxe Balcony</a></li>
+          <li><a href="family-room.html"      data-t="r3n">Family Room</a></li>
+          <li><a href="panoramic-suite.html"  data-t="r4n">Panoramic Suite</a></li>
+        </ul>
+      </div>
+      <div>
+        <span class="ft" data-t="fContact">Contact</span>
+        <ul>
+          <li>Rr. Murat Tërbaçi</li>
+          <li>Vlorë 9400, Albania</li>
+          <li style="margin-top:8px"><a href="tel:+355696961567">+355 69 696 1567</a></li>
+          <li><a href="https://www.instagram.com/grandmirage_/" target="_blank" rel="noopener">@grandmirage_</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-copy">© 2025 GRAND MIRAGE BOUTIQUE HOTEL · VLORË, ALBANIA · <span data-t="fRights">ALL RIGHTS RESERVED</span></div>
+  </div>
+</footer>
+
+<script>
+/* ═══ TRANSLATIONS ═════════════════════════════════════ */
+const TR = {
+  en:{
+    navHome:'Home', navAbout:'About', navRooms:'Rooms', navLoc:'Location',
+    navRev:'Reviews', navBook:'Book Now',
+    heroPre:'On the Vlorë seafront',
+    heroTitle:'The sea,\nat eye level.',
+    heroSub:'A 4-star boutique hotel where the Adriatic starts at your window. 80 metres to the sand.',
+    heroBook:'Book Your Stay', heroRooms:'See Rooms', scroll:'Scroll',
+    t1:'Guest Rating', t2:'To the Beach', t3:'Boutique Hotel', t4:'Front Desk',
+    mq:['Seafront Location','Sea-View Rooms','Free Parking','Sun Terrace','4-Star Comfort','Steps to the Beach','Breakfast Daily'],
+    introEyebrow:'The Hotel',
+    introTitle:'Where the sea is the first thing <em>you see.</em>',
+    introP1:'Grand Mirage sits directly on the Vlorë waterfront — where the Albanian Riviera meets the city. Modern rooms, private balconies, and a sun terrace that turns every morning into a reason to stay longer.',
+    introP2:'The beach is eighty metres away. The Adriatic is right there in the window. Everything else is detail.',
+    introBtn:'About the Hotel',
+    s1:'Boutique Rooms', s2:'From the Beach', s3:'Booking.com', s4:'Star Hotel',
+    roomsEyebrow:'Accommodation', roomsTitle:'Rooms with a view of the water.',
+    from:'From', night:'/ night', disc:'Discover →',
+    r1l:'Sea View', r1n:'Sea View Double',
+    r2l:'Deluxe',   r2n:'Deluxe Balcony Room',
+    r3l:'Family',   r3n:'Family Room',
+    r4l:'Suite',    r4n:'Panoramic Suite',
+    terrEyebrow:'Sun Terrace & Bar',
+    terrTitle:'Mornings with coffee. Evenings with the sea.',
+    terrP:'Our terrace looks straight out over the Bay of Vlorë. Breakfast — continental and Italian — is served as the morning light comes up over the water.',
+    terrF1:'Breakfast on the terrace daily', terrF2:'Bar open through the afternoon', terrF3:'Unobstructed sea views',
+    terrBtn:'Reserve a Stay',
+    amEyebrow:'Everything Included', amTitle:'Made for an easy stay.',
+    a1n:'Sea Views',     a1d:'Most rooms open directly onto the Adriatic with a private balcony.',
+    a2n:'80m to Beach',  a2d:'Vlorë Beach is a 90-second walk from the front door.',
+    a3n:'Free Parking',  a3d:'Private on-site parking for every guest, no reservation needed.',
+    a4n:'Free Wi-Fi',    a4d:'High-speed connection throughout every room and the terrace.',
+    a5n:'Breakfast Daily', a5d:'Continental and Italian options, fresh on the terrace each morning.',
+    a6n:'24h Reception', a6d:'Front desk and security around the clock, in three languages.',
+    galEyebrow:'Gallery', galTitle:'Inside Grand Mirage.',
+    revEyebrow:'Guest Reviews',
+    revQuote:'"Beautifully located right by the sea, with breathtaking views and easy beach access. Our third year here — and not the last."',
+    revBy:'— Returning guest · Booking.com',
+    revBtn:'Read All Reviews',
+    ctaEyebrow:'Reservations', ctaTitle:'Your sea view<br>is waiting.',
+    ctaSub:'Grand Mirage Boutique Hotel — Vlorë, Albania',
+    ctaBook:'Book Direct',
+    footTag:'A modern seafront boutique hotel on the Albanian Riviera. Steps from the beach, made for the view.',
+    fNav:'Explore', fRooms:'Rooms', fContact:'Contact', fRights:'ALL RIGHTS RESERVED',
+  },
+  sq:{
+    navHome:'Kreu', navAbout:'Rreth Nesh', navRooms:'Dhomat', navLoc:'Vendndodhja',
+    navRev:'Vlerësime', navBook:'Rezervo',
+    heroPre:'Në bregdetin e Vlorës',
+    heroTitle:'Deti,\npara syve.',
+    heroSub:'Një hotel modern boutique me 4 yje ku Adriatiku fillon te dritarja juaj. 80 metra nga plazhi.',
+    heroBook:'Rezervo Qëndrimin', heroRooms:'Shiko Dhomat', scroll:'Zbrit',
+    t1:'Vlerësimi', t2:'Nga Plazhi', t3:'Hotel Boutique', t4:'Recepsion',
+    mq:['Buzë Detit','Dhoma me Pamje Deti','Parkim Falas','Tarracë me Diell','Komfort 4 Yje','Hapa nga Plazhi','Mëngjes Çdo Ditë'],
+    introEyebrow:'Hoteli',
+    introTitle:'Ku deti është gjëja e parë <em>që sheh.</em>',
+    introP1:'Grand Mirage ndodhet pikërisht në bregdetin e Vlorës — atje ku Riviera Shqiptare takon qytetin. Dhoma moderne, ballkone private dhe një tarracë që e kthen çdo mëngjes në arsye për të qëndruar gjatë.',
+    introP2:'Plazhi është tetëdhjetë metra larg. Adriatiku është pikërisht te dritarja. Gjithçka tjetër është detaj.',
+    introBtn:'Rreth Hotelit',
+    s1:'Dhoma Boutique', s2:'Nga Plazhi', s3:'Booking.com', s4:'Yje Hotel',
+    roomsEyebrow:'Akomodimi', roomsTitle:'Dhoma me pamje nga deti.',
+    from:'Nga', night:'/ natë', disc:'Zbulo →',
+    r1l:'Pamje Deti', r1n:'Dhomë Dyshe me Pamje Deti',
+    r2l:'Deluxe',     r2n:'Dhomë Deluxe me Ballkon',
+    r3l:'Familjare',  r3n:'Dhomë Familjare',
+    r4l:'Suitë',      r4n:'Suitë Panoramike',
+    terrEyebrow:'Tarracë & Bar',
+    terrTitle:'Mëngjese me kafe. Mbrëmje me detin.',
+    terrP:'Tarraca jonë shikon drejt mbi Gjirin e Vlorës. Mëngjesi — kontinental dhe italian — shërbehet ndërsa drita e mëngjesit lind mbi ujë.',
+    terrF1:'Mëngjes në tarracë çdo ditë', terrF2:'Bar i hapur gjatë pasdites', terrF3:'Pamje të pandërprera deti',
+    terrBtn:'Rezervo Tani',
+    amEyebrow:'Gjithçka e Përfshirë', amTitle:'Krijuar për një qëndrim të lehtë.',
+    a1n:'Pamje Deti',     a1d:'Shumica e dhomave hapen drejt Adriatikut me ballkon privat.',
+    a2n:'80m nga Plazhi', a2d:'Plazhi i Vlorës është 90 sekonda në këmbë.',
+    a3n:'Parkim Falas',   a3d:'Parkim privat falas për çdo mysafir, pa rezervim.',
+    a4n:'Wi-Fi Falas',    a4d:'Lidhje me shpejtësi të lartë në çdo dhomë dhe tarracë.',
+    a5n:'Mëngjes Çdo Ditë', a5d:'Opsione kontinentale dhe italiane, të freskëta në tarracë.',
+    a6n:'Recepsion 24 orë', a6d:'Recepsion dhe siguri gjithë kohës, në tre gjuhë.',
+    galEyebrow:'Galeria', galTitle:'Brenda Grand Mirage.',
+    revEyebrow:'Vlerësime Mysafirësh',
+    revQuote:'"Vendndodhje e mrekullueshme buzë detit, me pamje mahnitëse dhe akses të lehtë në plazh. Viti ynë i tretë këtu — dhe jo i fundit."',
+    revBy:'— Mysafir i kthyer · Booking.com',
+    revBtn:'Lexo të Gjitha Vlerësimet',
+    ctaEyebrow:'Rezervime', ctaTitle:'Pamja juaj e detit<br>po pret.',
+    ctaSub:'Grand Mirage Boutique Hotel — Vlorë, Shqipëri',
+    ctaBook:'Rezervo Direkt',
+    footTag:'Një hotel modern boutique buzë detit në Rivierën Shqiptare. Disa hapa nga plazhi, krijuar për pamjen.',
+    fNav:'Eksploro', fRooms:'Dhomat', fContact:'Kontakt', fRights:'TË GJITHA TË DREJTAT E REZERVUARA',
+  },
+  it:{
+    navHome:'Home', navAbout:'Chi Siamo', navRooms:'Camere', navLoc:'Posizione',
+    navRev:'Recensioni', navBook:'Prenota',
+    heroPre:'Sul lungomare di Valona',
+    heroTitle:'Il mare,\nall\'altezza degli occhi.',
+    heroSub:'Un boutique hotel a 4 stelle dove l\'Adriatico inizia alla tua finestra. 80 metri dalla spiaggia.',
+    heroBook:'Prenota il Soggiorno', heroRooms:'Scopri le Camere', scroll:'Scorri',
+    t1:'Valutazione', t2:'Dalla Spiaggia', t3:'Boutique Hotel', t4:'Reception',
+    mq:['Fronte Mare','Camere Vista Mare','Parcheggio Gratuito','Terrazza Solarium','Comfort 4 Stelle','Passi dalla Spiaggia','Colazione Giornaliera'],
+    introEyebrow:"L'Hotel",
+    introTitle:'Dove il mare è la prima cosa <em>che vedi.</em>',
+    introP1:"Il Grand Mirage si trova direttamente sul lungomare di Valona — dove la Riviera Albanese incontra la città. Camere moderne, balconi privati e una terrazza solarium che trasforma ogni mattina in un motivo per restare.",
+    introP2:"La spiaggia è a ottanta metri. L'Adriatico è lì, dalla finestra. Tutto il resto è dettaglio.",
+    introBtn:"Sull'Hotel",
+    s1:'Camere Boutique', s2:'Dalla Spiaggia', s3:'Booking.com', s4:'Hotel Stelle',
+    roomsEyebrow:'Sistemazioni', roomsTitle:"Camere con vista sull'acqua.",
+    from:'Da', night:'/ notte', disc:'Scopri →',
+    r1l:'Vista Mare', r1n:'Doppia Vista Mare',
+    r2l:'Deluxe',     r2n:'Camera Deluxe con Balcone',
+    r3l:'Famiglia',   r3n:'Camera Familiare',
+    r4l:'Suite',      r4n:'Suite Panoramica',
+    terrEyebrow:'Terrazza & Bar',
+    terrTitle:'Mattine con caffè. Sere con il mare.',
+    terrP:"La nostra terrazza guarda dritta sulla Baia di Valona. La colazione — continentale e italiana — viene servita mentre la luce del mattino sale sull'acqua.",
+    terrF1:'Colazione in terrazza ogni mattina', terrF2:'Bar aperto nel pomeriggio', terrF3:'Vista mare ininterrotta',
+    terrBtn:'Prenota Ora',
+    amEyebrow:'Tutto Incluso', amTitle:'Pensato per un soggiorno facile.',
+    a1n:'Vista Mare',        a1d:"La maggior parte delle camere si apre sull'Adriatico con balcone privato.",
+    a2n:'80m dalla Spiaggia', a2d:'La spiaggia di Valona è a 90 secondi a piedi.',
+    a3n:'Parcheggio Gratuito', a3d:'Parcheggio privato gratuito per ogni ospite, senza prenotazione.',
+    a4n:'Wi-Fi Gratuito',    a4d:'Connessione ad alta velocità in ogni camera e in terrazza.',
+    a5n:'Colazione Giornaliera', a5d:'Opzioni continentali e italiane, fresche in terrazza ogni mattina.',
+    a6n:'Reception 24h',     a6d:'Reception e sicurezza 24 ore su 24, in tre lingue.',
+    galEyebrow:'Galleria', galTitle:'Dentro il Grand Mirage.',
+    revEyebrow:'Recensioni degli Ospiti',
+    revQuote:'"Splendidamente situato proprio sul mare, con viste mozzafiato e facile accesso alla spiaggia. Il nostro terzo anno qui — e non l\'ultimo."',
+    revBy:'— Ospite di ritorno · Booking.com',
+    revBtn:'Leggi Tutte le Recensioni',
+    ctaEyebrow:'Prenotazioni', ctaTitle:'La tua vista mare<br>ti aspetta.',
+    ctaSub:'Grand Mirage Boutique Hotel — Valona, Albania',
+    ctaBook:'Prenota Diretto',
+    footTag:'Un moderno boutique hotel sul lungomare della Riviera Albanese. A pochi passi dalla spiaggia, fatto per la vista.',
+    fNav:'Esplora', fRooms:'Camere', fContact:'Contatti', fRights:'TUTTI I DIRITTI RISERVATI',
+  }
+};
+
+let lang = (()=>{try{return localStorage.getItem('gmLang')||'en'}catch(e){return'en'}})();
+if(!TR[lang])lang='en';
+
+function buildTitle(text){
+  const el=document.getElementById('hTitle');
+  if(!el)return;
+  el.innerHTML='';
+  text.split('\n').forEach((line,li)=>{
+    const span=document.createElement('span');
+    span.className='line';
+    span.style.display='block';
+    line.split(' ').forEach((word,wi)=>{
+      const w=document.createElement('span');
+      w.className='w';
+      w.textContent=word;
+      w.style.animationDelay=(0.55+li*0.3+wi*0.16)+'s';
+      w.style.marginRight='0.22em';
+      span.appendChild(w);
+    });
+    el.appendChild(span);
+  });
+}
+
+function buildMarquee(items){
+  const t=document.getElementById('mtrack');
+  if(!t)return;
+  const one=items.map(i=>`<span class="mi">${i}<span class="mi-dot">✦</span></span>`).join('');
+  t.innerHTML=one+one;
+}
+
+function L(l){
+  lang=l;
+  try{localStorage.setItem('gmLang',l)}catch(e){}
+  const t=TR[l];
+  document.querySelectorAll('[data-t]').forEach(el=>{
+    const k=el.getAttribute('data-t');
+    if(t[k]!=null)el.innerHTML=t[k];
+  });
+  buildTitle(t.heroTitle);
+  buildMarquee(t.mq);
+  document.querySelectorAll('.lb').forEach(b=>{
+    const map={en:'EN',sq:'AL',it:'IT'};
+    b.classList.toggle('on',b.textContent.trim()===map[l]);
+  });
+  document.documentElement.lang=l;
+}
+
+/* ═══ NAV SCROLL ══════════════════════════════════════ */
+const nav=document.getElementById('nav');
+window.addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>60),{passive:true});
+
+/* ═══ MOBILE MENU ══════════════════════════════════════ */
+document.getElementById('ham').addEventListener('click',()=>document.getElementById('mob').classList.add('open'));
+document.getElementById('mobClose').addEventListener('click',()=>document.getElementById('mob').classList.remove('open'));
+document.querySelectorAll('#mob a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mob').classList.remove('open')));
+
+/* ═══ REVEAL ON SCROLL ════════════════════════════════ */
+const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')}),{threshold:.1});
+document.querySelectorAll('.reveal').forEach(el=>ro.observe(el));
+
+/* ═══ HERO CANVAS — drifting sky particles ════════════ */
+(function(){
+  const cv=document.getElementById('hcanvas');
+  const cx=cv.getContext('2d');
+  function resize(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight}
+  window.addEventListener('resize',resize,{passive:true});
+  resize();
+  const r=()=>Math.random();
+  const N=window.innerWidth<768?40:70;
+  const ps=Array.from({length:N},()=>({
+    x:r(),y:r(),vy:-(r()*.08+.025),vx:(r()-.5)*.04,
+    rad:r()*1.6+.4,t:r()*6.28,ts:r()*.025+.01,
+    c:r()>.5?[184,217,227]:[255,255,255]
+  }));
+  (function draw(){
+    cx.clearRect(0,0,cv.width,cv.height);
+    const W=cv.width,H=cv.height;
+    ps.forEach(p=>{
+      p.t+=p.ts;
+      const op=.18+.5*(Math.sin(p.t)*.5+.5);
+      const [r2,g,b]=p.c;
+      const gd=cx.createRadialGradient(p.x*W,p.y*H,0,p.x*W,p.y*H,p.rad*4);
+      gd.addColorStop(0,`rgba(${r2},${g},${b},${op})`);
+      gd.addColorStop(1,`rgba(${r2},${g},${b},0)`);
+      cx.fillStyle=gd;cx.beginPath();cx.arc(p.x*W,p.y*H,p.rad*4,0,6.28);cx.fill();
+      cx.fillStyle=`rgba(${r2},${g},${b},${Math.min(op*1.6,.95)})`;cx.beginPath();cx.arc(p.x*W,p.y*H,p.rad,0,6.28);cx.fill();
+      p.x+=p.vx*.001;p.y+=p.vy*.001;
+      if(p.y<-.02){p.y=1.02;p.x=r()}
+      if(p.x<-.02)p.x=1.02;if(p.x>1.02)p.x=-.02;
+    });
+    requestAnimationFrame(draw);
+  })();
+  window.addEventListener('scroll',()=>{cv.style.transform='translateY('+(scrollY*.14)+'px)'},{ passive:true });
+})();
+
+/* ═══ INIT ════════════════════════════════════════════ */
+document.addEventListener('DOMContentLoaded',()=>L(lang));
+</script>
+</body>
+</html>

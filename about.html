@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About | Grand Mirage Boutique Hotel Vlorë</title>
+<meta name="description" content="About Grand Mirage — a 4-star modern seafront boutique hotel in Vlorë, Albania. Sea-view rooms, sun terrace and genuine Albanian hospitality, steps from the beach.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.grandmirage.al/about">
+<meta property="og:type" content="website">
+<meta property="og:title" content="About Grand Mirage Boutique Hotel Vlorë">
+<meta property="og:description" content="A modern seafront boutique hotel on the Albanian Riviera.">
+<meta property="og:image" content="img/hero-about.jpg">
+<meta property="og:url" content="https://www.grandmirage.al/about">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="img/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&family=Marcellus&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="mirage-shared.css">
+<style>
+  .about-hero{display:grid;grid-template-columns:1fr 1fr;min-height:100vh;}
+  @media(max-width:900px){.about-hero{grid-template-columns:1fr;min-height:auto;}}
+  .ah-left{background:var(--navy);display:flex;flex-direction:column;justify-content:flex-end;padding:160px 64px 80px;}
+  @media(max-width:768px){.ah-left{padding:130px 26px 60px;}}
+  .ah-left .section-label{color:var(--blue2);}
+  .ah-left h1{font-family:var(--font-d);font-size:clamp(44px,5.5vw,78px);font-style:italic;font-weight:400;color:#fff;line-height:1.06;margin-bottom:26px;}
+  .ah-left h1 em{color:var(--sky);}
+  .ah-left .lead{font-size:14px;color:rgba(255,255,255,0.55);line-height:1.9;max-width:420px;}
+  .ah-right{overflow:hidden;}@media(max-width:900px){.ah-right{height:56vh;}}
+  .ah-right img{width:100%;height:100%;object-fit:cover;}
+  .phil{padding:120px 0;}
+  .phil-layout{display:grid;grid-template-columns:1fr 1fr;gap:96px;align-items:center;}
+  @media(max-width:900px){.phil-layout{grid-template-columns:1fr;gap:48px;}}
+  .phil h2{font-family:var(--font-d);font-size:clamp(32px,4vw,52px);font-style:italic;font-weight:400;margin-bottom:26px;line-height:1.16;}
+  .phil p{font-size:14.5px;color:var(--muted);line-height:1.95;margin-bottom:18px;}
+  .phil-stats{display:grid;grid-template-columns:1fr 1fr;gap:5px;}
+  .sb{padding:44px 36px;}
+  .sb:nth-child(1){background:var(--sky);}
+  .sb:nth-child(2){background:var(--navy);color:#fff;}
+  .sb:nth-child(3){background:var(--blue);color:#fff;}
+  .sb:nth-child(4){background:var(--cream2);border:1px solid var(--border);}
+  .sb-n{font-family:var(--font-d);font-size:62px;font-style:italic;line-height:1;display:block;}
+  .sb:nth-child(2) .sb-n,.sb:nth-child(3) .sb-n{color:var(--sky);}
+  .sb-l{font-size:10px;letter-spacing:0.14em;text-transform:uppercase;opacity:0.6;margin-top:8px;display:block;}
+  .strip{display:grid;grid-template-columns:1.5fr 1fr 1fr;height:460px;gap:5px;}
+  @media(max-width:768px){.strip{grid-template-columns:1fr;height:auto;}.strip>div{height:260px;}.strip>div:nth-child(n+3){display:none;}}
+  .strip>div{overflow:hidden;}.strip img{width:100%;height:100%;object-fit:cover;transition:transform 0.9s var(--ease-out);}
+  .strip>div:hover img{transform:scale(1.05);}
+  .vals{padding:120px 0;background:var(--cream2);}
+  .vals-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-top:54px;}
+  @media(max-width:768px){.vals-grid{grid-template-columns:1fr;}}
+  .vc{background:var(--white);padding:50px 38px;}
+  .vc-n{font-family:var(--font-d);font-size:12px;font-style:italic;color:var(--blue);letter-spacing:0.08em;display:block;margin-bottom:20px;}
+  .vc h3{font-family:var(--font-d);font-size:25px;font-style:italic;margin-bottom:14px;}
+  .vc p{font-size:13px;color:var(--muted);line-height:1.85;}
+</style>
+</head>
+<body>
+<nav id="navbar">
+  <a href="index.html" class="nav-logo-wrap"><img src="img/logo.png" alt="Grand Mirage Boutique Hotel" class="nav-logo-img"></a>
+  <div class="nav-links"><a href="about.html" class="nav-link">About</a><a href="sea-view-double.html" class="nav-link">Rooms</a><a href="location.html" class="nav-link">Location</a><a href="reviews.html" class="nav-link">Reviews</a><a href="faq.html" class="nav-link">FAQ</a></div>
+  <div class="nav-right"><div class="lang-sw"><button class="lang-btn active" onclick="setLang('en')">EN</button><span class="lang-div">/</span><button class="lang-btn" onclick="setLang('sq')">AL</button><span class="lang-div">/</span><button class="lang-btn" onclick="setLang('it')">IT</button></div><a href="booking.html" class="nav-cta">Book Now</a><button class="nav-hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button></div>
+</nav>
+<div class="mobile-menu" id="mobileMenu"><button class="mobile-close" id="mobileClose">✕</button><a href="index.html">Home</a><a href="about.html">About</a><a href="sea-view-double.html">Rooms</a><a href="location.html">Location</a><a href="reviews.html">Reviews</a><a href="faq.html">FAQ</a><a href="booking.html">Book Now</a><div class="mm-lang"><button class="lang-btn active" onclick="setLang('en')">EN</button><span class="lang-div">/</span><button class="lang-btn" onclick="setLang('sq')">AL</button><span class="lang-div">/</span><button class="lang-btn" onclick="setLang('it')">IT</button></div></div>
+
+<header class="about-hero">
+  <div class="ah-left">
+    <span class="section-label" data-i18n="aLabel">About Us</span>
+    <h1 data-i18n="aTitle">A modern hotel,<br>built around<br><em>the view.</em></h1>
+    <p class="lead" data-i18n="aLead">Grand Mirage is a 4-star boutique hotel on the Vlorë seafront — twelve rooms, a sun terrace over the water, and a team that treats every guest like a returning one.</p>
+  </div>
+  <div class="ah-right"><img src="img/room-green-sea.jpg" alt="Sea view room at Grand Mirage Vlorë"></div>
+</header>
+
+<section class="phil">
+  <div class="container">
+    <div class="phil-layout">
+      <div class="reveal">
+        <span class="section-label" data-i18n="pLabel">Our Philosophy</span>
+        <h2 data-i18n="pTitle">Small enough to care.<br>Modern enough to matter.</h2>
+        <p data-i18n="pText1">Grand Mirage was built on a simple idea: that Vlorë — one of the most beautiful stretches of the Adriatic — deserved a hotel that put the sea first. Not a tower of identical rooms, but a boutique property where the view, the light and the service all pull in the same direction.</p>
+        <p data-i18n="pText2">With just twelve rooms, we can do things larger hotels can't. We remember your name. We know which table on the terrace catches the morning sun. We tell you where the locals actually eat. It's a 4-star hotel that tries, quietly, to feel like more.</p>
+        <div class="gold-rule" style="margin-top:32px"></div>
+        <a href="booking.html" class="btn btn-navy" data-i18n="pBtn">Book a Stay</a>
+      </div>
+      <div class="phil-stats reveal reveal-d1">
+        <div class="sb"><span class="sb-n">12</span><span class="sb-l" data-i18n="ps1">Boutique Rooms</span></div>
+        <div class="sb"><span class="sb-n">80m</span><span class="sb-l" data-i18n="ps2">From the Beach</span></div>
+        <div class="sb"><span class="sb-n">4.7</span><span class="sb-l" data-i18n="ps3">Guest Rating</span></div>
+        <div class="sb"><span class="sb-n">24h</span><span class="sb-l" data-i18n="ps4">Reception</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div><img src="img/terrace-sea.jpg" alt="Sun terrace over the sea"></div>
+  <div><img src="img/room-seaview-taupe.jpg" alt="Sea view room"></div>
+  <div><img src="img/bath-mirror.jpg" alt="Modern bathroom"></div>
+</div>
+
+<section class="vals">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="section-label" data-i18n="vLabel">What We Stand For</span>
+      <h2 data-i18n="vTitle">Three things we never cut.</h2>
+    </div>
+    <div class="vals-grid">
+      <div class="vc reveal">
+        <span class="vc-n" data-i18n="v1n">I — The View</span>
+        <h3 data-i18n="v1t">The sea comes first.</h3>
+        <p data-i18n="v1p">Most of our rooms open directly onto the Adriatic. We designed the building, the balconies and the terrace around a single priority: that you should always be able to see the water.</p>
+      </div>
+      <div class="vc reveal reveal-d1">
+        <span class="vc-n" data-i18n="v2n">II — The Service</span>
+        <h3 data-i18n="v2t">Albanian hospitality.</h3>
+        <p data-i18n="v2p">Our reception runs 24 hours, in Albanian, English and Italian. But more than that — our team genuinely cares. Recommendations, transfers, a late check-out when we can: just ask.</p>
+      </div>
+      <div class="vc reveal reveal-d2">
+        <span class="vc-n" data-i18n="v3n">III — The Detail</span>
+        <h3 data-i18n="v3t">Modern, spotless, calm.</h3>
+        <p data-i18n="v3p">Soundproof windows, daily housekeeping, walk-in showers, fast Wi-Fi and contemporary finishes throughout. The things that make a stay effortless are the things we obsess over.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-strip">
+  <div class="cta-strip-bg" style="background-image:url('img/hero-about.jpg')"></div>
+  <div class="cta-strip-inner container">
+    <span class="section-label" data-i18n="ctaLabel">Reservations</span>
+    <h2 data-i18n="ctaTitle">Come stay by the sea.</h2>
+    <p class="cta-strip-sub" data-i18n="ctaSub">Grand Mirage Boutique Hotel — Vlorë, Albania</p>
+    <div class="cta-strip-btns">
+      <a href="booking.html" class="btn btn-blue" data-i18n="ctaBook">Book Direct</a>
+      <a href="https://wa.me/355696961567" class="btn btn-wa"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg> WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div>
+        <img src="img/logo.png" alt="Grand Mirage Boutique Hotel" class="footer-logo">
+        <p class="footer-brand-text" data-i18n="footTagline">A modern seafront boutique hotel on the Albanian Riviera. Steps from the beach, made for the view.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/grandmirage_/" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="https://www.facebook.com/p/Grand-Mirage-Hotel-100083367399379/" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 12a10 10 0 1 0-11.56 9.88v-6.99H7.9V12h2.54V9.8c0-2.5 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99A10 10 0 0 0 22 12Z"/></svg></a>
+          <a href="https://wa.me/355696961567" target="_blank" rel="noopener" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg></a>
+        </div>
+      </div>
+      <div><span class="footer-col-title" data-i18n="footNav">Explore</span><ul><li><a href="index.html" data-i18n="navHome">Home</a></li><li><a href="about.html" data-i18n="navAbout">About</a></li><li><a href="location.html" data-i18n="navLoc">Location</a></li><li><a href="reviews.html" data-i18n="navRev">Reviews</a></li><li><a href="faq.html">FAQ</a></li></ul></div>
+      <div><span class="footer-col-title" data-i18n="footRooms">Rooms</span><ul><li><a href="sea-view-double.html" data-i18n="r1name">Sea View Double</a></li><li><a href="deluxe-balcony.html" data-i18n="r2name">Deluxe Balcony</a></li><li><a href="family-room.html" data-i18n="r3name">Family Room</a></li><li><a href="panoramic-suite.html" data-i18n="r4name">Panoramic Suite</a></li></ul></div>
+      <div><span class="footer-col-title" data-i18n="footContact">Contact</span><ul><li>Rr. Murat Tërbaçi</li><li>Vlorë 9400, Albania</li><li style="margin-top:10px"><a href="tel:+355696961567">+355 69 696 1567</a></li><li><a href="https://www.instagram.com/grandmirage_/" target="_blank" rel="noopener">@grandmirage_</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">© 2025 GRAND MIRAGE BOUTIQUE HOTEL · VLORË, ALBANIA · <span data-i18n="footRights">ALL RIGHTS RESERVED</span></div>
+  </div>
+</footer>
+
+<script src="mirage-lang.js"></script>
+<script>
+// page-specific translations merged into T
+Object.keys(T).forEach(l=>Object.assign(T[l], ({
+  en:{aLabel:"About Us",aTitle:"A modern hotel,<br>built around<br><em>the view.</em>",aLead:"Grand Mirage is a 4-star boutique hotel on the Vlorë seafront — twelve rooms, a sun terrace over the water, and a team that treats every guest like a returning one.",pLabel:"Our Philosophy",pTitle:"Small enough to care.<br>Modern enough to matter.",pText1:"Grand Mirage was built on a simple idea: that Vlorë — one of the most beautiful stretches of the Adriatic — deserved a hotel that put the sea first. Not a tower of identical rooms, but a boutique property where the view, the light and the service all pull in the same direction.",pText2:"With just twelve rooms, we can do things larger hotels can't. We remember your name. We know which table on the terrace catches the morning sun. We tell you where the locals actually eat. It's a 4-star hotel that tries, quietly, to feel like more.",pBtn:"Book a Stay",ps1:"Boutique Rooms",ps2:"From the Beach",ps3:"Guest Rating",ps4:"Reception",vLabel:"What We Stand For",vTitle:"Three things we never cut.",v1n:"I — The View",v1t:"The sea comes first.",v1p:"Most of our rooms open directly onto the Adriatic. We designed the building, the balconies and the terrace around a single priority: that you should always be able to see the water.",v2n:"II — The Service",v2t:"Albanian hospitality.",v2p:"Our reception runs 24 hours, in Albanian, English and Italian. But more than that — our team genuinely cares. Recommendations, transfers, a late check-out when we can: just ask.",v3n:"III — The Detail",v3t:"Modern, spotless, calm.",v3p:"Soundproof windows, daily housekeeping, walk-in showers, fast Wi-Fi and contemporary finishes throughout. The things that make a stay effortless are the things we obsess over.",ctaLabel:"Reservations",ctaTitle:"Come stay by the sea.",ctaSub:"Grand Mirage Boutique Hotel — Vlorë, Albania",ctaBook:"Book Direct"},
+  sq:{aLabel:"Rreth Nesh",aTitle:"Një hotel modern,<br>ndërtuar rreth<br><em>pamjes.</em>",aLead:"Grand Mirage është një hotel boutique me 4 yje në bregdetin e Vlorës — dymbëdhjetë dhoma, një tarracë mbi ujë, dhe një ekip që e trajton çdo mysafir si të kthyer.",pLabel:"Filozofia Jonë",pTitle:"Mjaft i vogël për t'u kujdesur.<br>Mjaft modern për të rëndësuar.",pText1:"Grand Mirage u ndërtua mbi një ide të thjeshtë: që Vlora — një nga pjesët më të bukura të Adriatikut — meritonte një hotel që e vinte detin të parin. Jo një kullë dhomash identike, por një pronë boutique ku pamja, drita dhe shërbimi tërhiqen në të njëjtin drejtim.",pText2:"Me vetëm dymbëdhjetë dhoma, ne mund të bëjmë gjëra që hotelet e mëdha nuk mund. Ne kujtojmë emrin tuaj. E dimë cila tavolinë në tarracë e kap diellin e mëngjesit. Ju themi ku hanë vërtet vendasit. Është një hotel 4-yje që përpiqet, në heshtje, të ndihet si më shumë.",pBtn:"Rezervo një Qëndrim",ps1:"Dhoma Boutique",ps2:"Nga Plazhi",ps3:"Vlerësimi",ps4:"Recepsion",vLabel:"Çfarë Përfaqësojmë",vTitle:"Tre gjëra që nuk i heqim kurrë.",v1n:"I — Pamja",v1t:"Deti vjen i pari.",v1p:"Shumica e dhomave tona hapen drejt Adriatikut. E projektuam ndërtesën, ballkonet dhe tarracën rreth një prioriteti: që ju gjithmonë të mund ta shihni ujin.",v2n:"II — Shërbimi",v2t:"Mikpritje shqiptare.",v2p:"Recepsioni ynë punon 24 orë, në shqip, anglisht dhe italisht. Por më shumë se kaq — ekipi ynë vërtet kujdeset. Rekomandime, transferta, një check-out të vonë kur mundemi: thjesht pyesni.",v3n:"III — Detaji",v3t:"Modern, i pastër, i qetë.",v3p:"Dritare të izoluara nga zhurma, pastrim ditor, dushe walk-in, Wi-Fi i shpejtë dhe finitura bashkëkohore kudo. Gjërat që e bëjnë qëndrimin pa mundim janë ato për të cilat ne obsesionohemi.",ctaLabel:"Rezervime",ctaTitle:"Eja qëndro buzë detit.",ctaSub:"Grand Mirage Boutique Hotel — Vlorë, Shqipëri",ctaBook:"Rezervo Direkt"},
+  it:{aLabel:"Chi Siamo",aTitle:"Un hotel moderno,<br>costruito attorno<br><em>alla vista.</em>",aLead:"Il Grand Mirage è un boutique hotel a 4 stelle sul lungomare di Valona — dodici camere, una terrazza solarium sull'acqua e un team che tratta ogni ospite come uno di ritorno.",pLabel:"La Nostra Filosofia",pTitle:"Abbastanza piccolo da avere cura.<br>Abbastanza moderno da contare.",pText1:"Il Grand Mirage è nato da un'idea semplice: che Valona — uno dei tratti più belli dell'Adriatico — meritasse un hotel che mettesse il mare al primo posto. Non una torre di camere identiche, ma una struttura boutique dove vista, luce e servizio vanno nella stessa direzione.",pText2:"Con sole dodici camere, possiamo fare cose che gli hotel più grandi non possono. Ricordiamo il vostro nome. Sappiamo quale tavolo della terrazza prende il sole del mattino. Vi diciamo dove mangiano davvero i locali. È un hotel a 4 stelle che cerca, in silenzio, di sembrare di più.",pBtn:"Prenota un Soggiorno",ps1:"Camere Boutique",ps2:"Dalla Spiaggia",ps3:"Valutazione",ps4:"Reception",vLabel:"Ciò in cui Crediamo",vTitle:"Tre cose a cui non rinunciamo.",v1n:"I — La Vista",v1t:"Il mare viene prima.",v1p:"La maggior parte delle nostre camere si apre direttamente sull'Adriatico. Abbiamo progettato l'edificio, i balconi e la terrazza attorno a una sola priorità: che possiate sempre vedere l'acqua.",v2n:"II — Il Servizio",v2t:"Ospitalità albanese.",v2p:"La nostra reception è attiva 24 ore, in albanese, inglese e italiano. Ma più di questo — il nostro team ci tiene davvero. Consigli, transfer, un check-out tardivo quando possiamo: basta chiedere.",v3n:"III — Il Dettaglio",v3t:"Moderno, immacolato, calmo.",v3p:"Finestre insonorizzate, pulizia giornaliera, docce walk-in, Wi-Fi veloce e finiture contemporanee ovunque. Le cose che rendono un soggiorno senza sforzo sono quelle che ci ossessionano.",ctaLabel:"Prenotazioni",ctaTitle:"Vieni a stare sul mare.",ctaSub:"Grand Mirage Boutique Hotel — Valona, Albania",ctaBook:"Prenota Diretto"}
+})[l]));
+const navbar=document.getElementById('navbar');
+window.addEventListener('scroll',()=>navbar.classList.toggle('scrolled',window.scrollY>70),{passive:true});
+document.getElementById('hamburger').addEventListener('click',()=>document.getElementById('mobileMenu').classList.add('open'));
+document.getElementById('mobileClose').addEventListener('click',()=>document.getElementById('mobileMenu').classList.remove('open'));
+document.querySelectorAll('.mobile-menu a').forEach(a=>a.addEventListener('click',()=>document.getElementById('mobileMenu').classList.remove('open')));
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)e.target.classList.add('active');}),{threshold:0.12});
+document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+document.addEventListener('DOMContentLoaded',()=>initLang());
+</script>
+</body>
+</html>
